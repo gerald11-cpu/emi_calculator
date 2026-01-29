@@ -1,0 +1,105 @@
+<!-- Section: EMI Calculator Landing Page -->
+<section class="background-radial-gradient overflow-hidden" style="height: 100vh;">
+  <style>
+    .background-radial-gradient {
+      background-color: hsl(218, 41%, 15%);
+      background-image:
+        radial-gradient(650px circle at 0% 0%,
+          hsl(218, 41%, 35%) 15%,
+          hsl(218, 41%, 30%) 35%,
+          hsl(218, 41%, 20%) 75%,
+          hsl(218, 41%, 19%) 80%,
+          transparent 100%),
+        radial-gradient(1250px circle at 100% 100%,
+          hsl(218, 41%, 45%) 15%,
+          hsl(218, 41%, 30%) 35%,
+          hsl(218, 41%, 20%) 75%,
+          hsl(218, 41%, 19%) 80%,
+          transparent 100%);
+    }
+
+    #radius-shape-1 {
+      height: 220px;
+      width: 220px;
+      top: -60px;
+      left: -130px;
+      background: radial-gradient(#5b2cff, #a855f7);
+    }
+
+    #radius-shape-2 {
+      width: 300px;
+      height: 300px;
+      bottom: -80px;
+      right: -120px;
+      background: radial-gradient(#5b2cff, #a855f7);
+      border-radius: 50%;
+    }
+
+    .bg-glass {
+      background-color: hsla(0, 0%, 100%, 0.92);
+      backdrop-filter: blur(25px);
+      border-radius: 16px;
+    }
+  </style>
+
+  <div class="container px-4 py-5 text-center text-lg-start">
+    <div class="row align-items-center min-vh-100">
+
+      <!-- Left Content -->
+      <div class="col-lg-6 mb-5 mb-lg-0">
+        <h1 class="display-4 fw-bold mb-4" style="color: hsl(218, 81%, 95%)">
+          Smart EMI Calculator <br />
+          <span style="color: hsl(218, 81%, 75%)">
+            Plan your loans better
+          </span>
+        </h1>
+
+        <p class="fs-5 opacity-75" style="color: hsl(218, 81%, 85%)">
+          Calculate your monthly EMIs instantly and make informed
+          financial decisions for home loans, car loans, and personal loans.
+        </p>
+
+        <p class="opacity-75" style="color: hsl(218, 81%, 85%)">
+          Simple • Fast • Accurate
+        </p>
+      </div>
+
+      <!-- Right Card -->
+      <div class="col-lg-6 position-relative">
+        <div id="radius-shape-1" class="position-absolute rounded-circle"></div>
+        <div id="radius-shape-2" class="position-absolute"></div>
+
+        <div class="card bg-glass shadow-lg">
+          <div class="card-body px-5 py-5 text-center">
+
+            <h3 class="fw-bold mb-3">Get Started</h3>
+            <p class="text-muted mb-4">
+              Login or create an account to use the EMI Calculator
+            </p>
+
+            <div class="d-grid gap-3">
+              <a href="/login"><button class="btn btn-primary btn-lg w-100">
+                Login
+              </button></a>
+              
+
+              <a href="/register"><button class="btn btn-outline-primary btn-lg w-100">
+                Register
+              </button></a>
+              
+            </div>
+
+            <hr class="my-4" />
+
+            <p class="text-muted small mb-0">
+              Secure • Free • Easy to use
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Section -->

@@ -1,0 +1,121 @@
+<div class="container my-5">
+  <div class="d-flex justify-content-end ">
+    <a href="" >
+    <button class="btn btn-outline-success  btn-lg px-4">Logout</button>
+  </a>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+
+      <!-- Card Wrapper -->
+      <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-4 p-md-5">
+
+          <!-- Title -->
+          <h2 class="text-center fw-bold mb-4 ">
+            EMI Calculator
+          </h2>
+          <p class="text-center text-muted mb-5">
+            Calculate your monthly EMI easily and plan your finances better
+          </p>
+
+          <div class="row g-4">
+
+            <!-- Inputs Section -->
+            <div class="col-md-6">
+
+              <div class="mb-4">
+                <label class="form-label fw-semibold">
+                  Loan Amount (₹)
+                </label>
+                <input
+                  type="number"
+                  class="form-control form-control-lg"
+                  placeholder="Enter loan amount"
+                  [(ngModel)]="loanAmount">
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label fw-semibold">
+                  Interest Rate (%)
+                </label>
+                <input
+                  type="number"
+                  class="form-control form-control-lg"
+                  placeholder="Annual interest rate"
+                  [(ngModel)]="interestRate">
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label fw-semibold">
+                  Loan Tenure (Years)
+                </label>
+                <input
+                  type="number"
+                  class="form-control form-control-lg"
+                  placeholder="Loan duration in years"
+                  [(ngModel)]="loanTenure">
+              </div>
+
+              <!-- Buttons -->
+              <div class="d-flex gap-3 mt-4">
+                <button
+                  class="btn btn-outline-primary btn-lg px-4"
+                  (click)="calculateEMI()">
+                  Calculate EMI
+                </button>
+
+                <button
+                  class="btn btn-outline-danger btn-lg px-4"
+                  (click)="reset()">
+                  Reset
+                </button>
+              </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="col-md-6">
+              <div class="card h-100 bg-light border-0 rounded-4">
+                <div class="card-body p-4">
+
+                  <h4 class="fw-bold mb-4 ">
+                    EMI Details
+                  </h4>
+
+                  <div class="mb-3 d-flex justify-content-between">
+                    <span class="text-muted">Monthly EMI</span>
+                    <span class="fw-bold">₹ {{ emi }}</span>
+                  </div>
+
+                  <div class="mb-3 d-flex justify-content-between">
+                    <span class="text-muted">Principal Amount</span>
+                    <span class="fw-bold">₹ {{ loanAmount }}</span>
+                  </div>
+
+                  <div class="mb-3 d-flex justify-content-between">
+                    <span class="text-muted">Total Interest</span>
+                    <span class="fw-bold">₹ {{ totalInterest }}</span>
+                  </div>
+
+                  <hr>
+
+                  <div class="d-flex justify-content-between fs-5">
+                    <span class="fw-semibold">Total Amount</span>
+                    <span class="fw-bold text-danger">
+                      ₹ {{ totalAmount }}
+                    </span>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+  
+</div>

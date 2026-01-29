@@ -1,0 +1,25 @@
+.small-section {
+  min-height: 95vh;
+}
+
+.small-card {
+  border-radius: 18px;
+}
+
+.small-card i {
+  font-size: 14px;
+}
+
+.small-img {
+  max-width: 90%;
+}
+
+.form-control-sm {
+  font-size: 0.85rem;
+  padding: 6px 10px;
+}
+
+.btn-sm {
+  font-size: 0.85rem;
+  padding: 6px 18px;
+}
